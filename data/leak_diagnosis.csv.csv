@@ -1,0 +1,6 @@
+cause_id,root_cause,severity,evidence_type,solo_impact,inst_impact,fixability
+1,"Pricing friction",HIGH,Quantitative,"Price is 10-33% of solo income","Price is 0.1-0.3% of inst revenue",MEDIUM
+2,"Unclear ROI",HIGH,Qualitative,"Cannot calculate earnings gain before paying","Clear ROI: 200 students × efficiency = ₹X",HIGH
+3,"Shallow activation",MEDIUM,Behavioral,"Logs in but never hosts real paid class","Staff sets up fully in 2-3 days",HIGH
+4,"Free alternatives",HIGH,Competitive,"WhatsApp+YouTube+UPI works for 25 students","Free tools cannot manage 200+ students",LOW
+5,"Onboarding complex",MEDIUM,UX,"One person setting up alone in 14 days","Dedicated admin completes setup fast",HIGH

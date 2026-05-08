@@ -1,0 +1,11 @@
+segment,transition,conv_pct,status
+Institute,"Aware → Trial",10.00,"CRITICAL LEAK"
+Institute,"Retained → Expanded",30.00,"NEEDS ATTENTION"
+Institute,"Activated → Paid",50.00,HEALTHY
+Institute,"Trial → Activated",60.00,HEALTHY
+Institute,"Paid → Retained",80.00,HEALTHY
+"Solo Tutor","Aware → Trial",10.00,"CRITICAL LEAK"
+"Solo Tutor","Activated → Paid",15.00,"CRITICAL LEAK"
+"Solo Tutor","Retained → Expanded",15.00,"CRITICAL LEAK"
+"Solo Tutor","Trial → Activated",25.00,"NEEDS ATTENTION"
+"Solo Tutor","Paid → Retained",60.00,HEALTHY

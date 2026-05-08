@@ -1,0 +1,11 @@
+transition,segment,conv_pct
+"Aware → Trial","Solo Tutor",10.00
+"Trial → Activated","Solo Tutor",25.00
+"Activated → Paid","Solo Tutor",15.00
+"Paid → Retained","Solo Tutor",60.00
+"Retained → Expanded","Solo Tutor",15.00
+"Aware → Trial",Institute,10.00
+"Trial → Activated",Institute,60.00
+"Activated → Paid",Institute,50.00
+"Paid → Retained",Institute,80.00
+"Retained → Expanded",Institute,30.00

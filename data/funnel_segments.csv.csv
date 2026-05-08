@@ -1,0 +1,13 @@
+stage_order,stage_name,segment,educators,arpu_monthly
+1,Aware,"Solo Tutor",70000,4000
+2,Trial,"Solo Tutor",7000,4000
+3,Activated,"Solo Tutor",1750,4000
+4,Paid,"Solo Tutor",263,4000
+5,Retained,"Solo Tutor",158,4000
+6,Expanded,"Solo Tutor",24,4000
+1,Aware,Institute,30000,12000
+2,Trial,Institute,3000,12000
+3,Activated,Institute,1800,12000
+4,Paid,Institute,900,12000
+5,Retained,Institute,720,12000
+6,Expanded,Institute,216,12000

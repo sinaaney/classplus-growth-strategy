@@ -1,0 +1,7 @@
+stage_order,stage_name,educators,prev_stage,conversion_pct,drop_off
+1,Aware,100000,NULL,NULL,NULL
+2,Trial,10000,100000,10.0,90000
+3,Activated,4000,10000,40.0,6000
+4,Paid,800,4000,20.0,3200
+5,Retained,560,800,70.0,240
+6,Expanded,140,560,25.0,420

@@ -1,0 +1,4 @@
+plan_name,price_inr,target_segment,conv_rate_pct,users_converted,annual_rev_cr,upgrade_rate,upgraded_users,upgrade_rev_cr
+"Current ₹3000 plan",3000,"All solo tutors",15.00,263,0.95,0.00,0,0.00
+"₹999 starter plan",999,"Under 50 students",40.00,700,0.84,30.00,210,0.76
+"Upgraded to full",4000,"Grown past 50 students",100.00,210,1.01,0.00,0,0.00

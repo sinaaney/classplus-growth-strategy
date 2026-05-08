@@ -1,0 +1,4 @@
+exp_id,experiment,current_conversion,target_conversion,current_rev_cr,projected_rev_cr,rev_uplift_cr,cost_to_build,roi_efficiency
+3,"₹999 starter plan",15.00%,40.00%,1.26,1.85,0.59,"Low — 1 week",2.36
+1,"Earnings calculator",15.00%,25.00%,1.26,2.10,0.84,"Low — 2 weeks",1.68
+2,"First earning flow",15.00%,35.00%,1.26,2.94,1.68,"Medium — 6 weeks",1.12

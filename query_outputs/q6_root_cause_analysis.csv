@@ -1,0 +1,6 @@
+cause_id,root_cause,severity,solo_impact,fixability,priority
+2,"Unclear ROI",HIGH,"Cannot calculate earnings gain before paying",HIGH,"FIX FIRST"
+1,"Pricing friction",HIGH,"Price is 10-33% of solo income",MEDIUM,"FIX SECOND"
+4,"Free alternatives",HIGH,"WhatsApp+YouTube+UPI works for 25 students",LOW,MONITOR
+3,"Shallow activation",MEDIUM,"Logs in but never hosts real paid class",HIGH,"NICE TO HAVE"
+5,"Onboarding complex",MEDIUM,"One person setting up alone in 14 days",HIGH,"NICE TO HAVE"
